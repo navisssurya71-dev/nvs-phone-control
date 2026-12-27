@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0b1220;
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+header {
+  padding: 28px 20px;
+  background: #111c30;
+  border-bottom: 1px solid #26364f;
+}
+
+header h1 {
+  color: #55aaff;
+  font-size: 25px;
+}
+
+header p {
+  color: #9aabc2;
+  margin-top: 8px;
+}
+
+main {
+  padding: 24px 16px;
+}
+
+.device-card {
+  max-width: 600px;
+  margin: auto;
+  padding: 24px;
+  background: #142239;
+  border: 1px solid #29415f;
+  border-radius: 14px;
+}
+
+.device-card h2 {
+  margin-bottom: 14px;
+}
+
+#status {
+  color: #a9bad0;
+  margin-bottom: 20px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: #1685e8;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:active {
+  background: #0868bd;
+}
